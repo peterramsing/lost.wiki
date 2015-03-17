@@ -1,1 +1,1 @@
-Welcome to the lost wiki!
+Welcome to the Lost Grid wiki!
