@@ -18,6 +18,9 @@ Are you stuck with a set number of columns? Even if you can modify the base numb
 ## Clean markup
 Do you have to add several classes to elements in your markup for the grid to function?
 
+## Terse markup
+Can you create columns with just one wrapping element?
+
 ## Real gutters
 http://imgur.com/a/OWyOQ provides a good explanation of what real gutters are, but in short, are the gutters between columns created by padding or an actual space between them (typically margin)?
 
