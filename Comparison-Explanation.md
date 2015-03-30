@@ -46,5 +46,5 @@ What does the library look like? Can I read through it's source code quickly?
 
 What does the output code look like? Does it apply a dozen CSS rules? Is it overriding dozens of CSS rules? How bloated is the CSS it generates?
 
-## Old browser fallback
-Does it provide support for old browsers (IE8+)?
+## Vertical Grids
+Can you make vertical grids with it?
