@@ -12,14 +12,14 @@ I suppose this is in the eye of the beholder. Someone who is a master of Susy co
 ## Works with Masonry
 Does the grid work with plugins like [jQuery Masonry](http://masonry.desandro.com/) and [Isotope](http://isotope.metafizzy.co/)?
 
+## Terse markup
+Can you create columns with just one wrapping element?
+
 ## On-the-fly grids
 Are you stuck with a set number of columns? Even if you can modify the base number of columns you have, are you stuck using that many columns (e.g. 16 or 24)? Can you make a grid for one section of your site, and immediately below that create another grid?
 
 ## Clean markup
 Do you have to add several classes to elements in your markup for the grid to function?
-
-## Terse markup
-Can you create columns with just one wrapping element?
 
 ## Real gutters
 http://imgur.com/a/OWyOQ provides a good explanation of what real gutters are, but in short, are the gutters between columns created by padding or an actual space between them (typically margin)?
