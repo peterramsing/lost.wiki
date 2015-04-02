@@ -48,3 +48,6 @@ What does the output code look like? Does it apply a dozen CSS rules? Is it over
 
 ## Vertical Grids
 Can you make vertical grids with it?
+
+## Waffle Grids
+Can you make a grid that spaces out blocks both horizontally as well as vertically?
