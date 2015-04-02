@@ -51,3 +51,6 @@ Can you make vertical grids with it?
 
 ## Waffle Grids
 Can you make a grid that spaces out blocks both horizontally as well as vertically?
+
+## Fixed Gutters
+Are gutters a very specific width? For instance, `30px` **exactly**, not `29.5633px`, but `30px` on the dot. Can you pass other values to these gutters? For instance, `2rem`?
