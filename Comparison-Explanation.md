@@ -27,6 +27,9 @@ http://imgur.com/a/OWyOQ provides a good explanation of what real gutters are, b
 ## Stylus support
 Does the grid support Stylus?
 
+## LESS support
+Does the grid support LESS?
+
 ## No Additional Ratio Context
 In some form or fashion almost every ratio grid system requires you to tell it what a column's container's size is. This is how it's able to calculate a nested column's size.
 
