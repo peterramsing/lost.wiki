@@ -39,7 +39,7 @@ In order for ratio grid systems to calculate the difference, you need to tell it
 
 Lost doesn't need to this if you're leveraging the default `calc()` syntax. It's the only grid system that can do this.
 
-## Consistent Horizontal Gutters
+## Consistent Gutters on All Sides
 Does the grid have horizontal gutters that are the exact same size as the vertical gutters?
 
 Non-`calc()` grid systems cannot do this no matter what.
