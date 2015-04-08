@@ -49,6 +49,8 @@ What does the library look like? Can I read through it's source code quickly?
 
 What does the output code look like? Does it apply a dozen CSS rules? Is it overriding dozens of CSS rules? How bloated is the CSS it generates?
 
+How many stylesheets do I have to dig through to see the source code? How bloated is the CSS file that I have to import?
+
 ## Vertical Grids
 Can you make vertical grids with it?
 
