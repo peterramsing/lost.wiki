@@ -24,11 +24,17 @@ Do you have to add several classes to elements in your markup for the grid to fu
 ## Real gutters
 http://imgur.com/a/OWyOQ provides a good explanation of what real gutters are, but in short, are the gutters between columns created by padding or an actual space between them (typically margin)?
 
+## Sass support
+Does the grid support Sass/SCSS?
+
 ## Stylus support
 Does the grid support Stylus?
 
 ## LESS support
 Does the grid support LESS?
+
+## CSS support
+Does the grid support vanilla CSS?
 
 ## No Additional Ratio Context
 In some form or fashion almost every ratio grid system requires you to tell it what a column's container's size is. This is how it's able to calculate a nested column's size.
