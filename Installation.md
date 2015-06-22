@@ -1,6 +1,7 @@
 - [Gulp](#gulp)
 - [Grunt](#grunt)
 - [Brunch](#brunch)
+- [Stylus](#stylus)
 
 &nbsp;
 
@@ -133,3 +134,13 @@ exports.config =
 - Run `brunch watch`
 
 This will watch your app/style.css file for any changes and then process it with Autoprefixer and Lost Grid (which will convert Lost Grid rules into vanilla CSS code), and output the processed CSS to public/app.css.
+
+&nbsp;
+
+##### Stylus
+To use Lost with the Stylus preprocessor, use [PostStylus](https://github.com/seaneking/poststylus) and implement `poststylus('lost')` as a regular Stylus plugin:
+```
+stylus(css).use(poststylus('lost'))
+```
+
+See the [PostStylus Docs](https://github.com/seaneking/poststylus) for more examples (Gulp, Grunt, CLI, etc.).
