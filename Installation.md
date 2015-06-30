@@ -2,6 +2,7 @@
 - [Grunt](#grunt)
 - [Brunch](#brunch)
 - [Stylus](#stylus)
+- [JavaScript](#javascript)
 
 &nbsp;
 
@@ -144,3 +145,33 @@ stylus(css).use(poststylus('lost'))
 ```
 
 See the [PostStylus Docs](https://github.com/seaneking/poststylus) for more examples (Gulp, Grunt, CLI, etc.).
+
+&nbsp;
+
+##### JavaScript
+
+To use Lost directly with node.js
+
+```javascript
+var postcss = require('postcss');
+var lost = require('lost');
+
+postcss([ lost ]).process(css).then(function (result) {
+    result.warnings().forEach(function (warn) {
+        console.warn(warn.toString());
+    });
+    console.log(result.css);
+});
+```
+
+To pass options through to Lost:
+```javascript
+var lost_options = {"gutter": "30px", "flexbox": "no-flex", "cycle": "auto"};
+
+postcss([ lost(lost_options) ]).process(css).then(function (result) {
+    result.warnings().forEach(function (warn) {
+        console.warn(warn.toString());
+    });
+    console.log(result.css);
+});
+```
