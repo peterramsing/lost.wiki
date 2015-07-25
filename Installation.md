@@ -3,6 +3,8 @@
 - [Brunch](#brunch)
 - [Stylus](#stylus)
 - [JavaScript](#javascript)
+- [Webpack](#webpack)
+
 
 &nbsp;
 
@@ -174,4 +176,17 @@ postcss([ lost(lost_options) ]).process(css).then(function (result) {
     });
     console.log(result.css);
 });
+```
+
+
+&nbsp;
+
+##### Webpack
+
+To use Lost within your webpack config (assuming you have [postcss-loader](https://github.com/postcss/postcss-loader) installed & configured) : 
+
+```
+ postcss: [
+    require('lost')
+  ]
 ```
