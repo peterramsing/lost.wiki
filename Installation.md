@@ -183,6 +183,8 @@ postcss([ lost(lost_options) ]).process(css).then(function (result) {
 
 ##### Webpack
 
+- Install [Lost](https://github.com/corysimmons/lost) `npm install --save lost`
+
 To use Lost within your webpack config (assuming you have [postcss-loader](https://github.com/postcss/postcss-loader) installed & configured) : 
 
 ```
