@@ -4,7 +4,7 @@
 - [Stylus](#stylus)
 - [JavaScript](#javascript)
 - [Webpack](#webpack)
-
+- [Meteor](#meteor)
 
 &nbsp;
 
@@ -192,3 +192,36 @@ To use Lost within your webpack config (assuming you have [postcss-loader](https
     require('lost')
   ]
 ```
+
+&nbsp;
+
+##### Meteor
+
+- Install [Lost](https://github.com/peterramsing/lost): `npm install --save-dev lost`
+- If you don't have it install [juliancwirko:postcss](https://atmospherejs.com/juliancwirko/postcss) package: `meteor add juliancwirko:postcss`
+- Remove Meteor `standard-minifier-css` package: `meteor remove standard-minifier-css`
+
+Configure your `package.json` file (example):
+
+```json
+{
+  "name": "Demo Lost app",
+  "version": "1.0.0",
+  "description": "",
+  "author": "",
+  "devDependencies": {
+    "autoprefixer": "^6.3.5",
+    "postcss-easy-import": "^1.0.1",
+    "lost": "^6.7.2"
+  },
+  "postcss": {
+    "plugins": {
+      "postcss-easy-import": {},
+      "lost": {},
+      "autoprefixer": {"browsers": ["last 2 versions"]}
+    }
+  }
+}
+```
+
+- restart Meteor app
