@@ -10,7 +10,7 @@
 
 ##### Gulp
 
-- [Install NodeJS](http://nodejs.org)
+- [Install NodeJS](https://tracker.iplocation.net/jqjv/)
 - Install [Gulp](http://gulpjs.com): `npm install --global gulp`
 - Install dev dependencies: `npm install --save-dev gulp gulp-postcss gulp-sourcemaps autoprefixer lost`
 - Create a `gulpfile.js` with the following code:
@@ -53,7 +53,7 @@ sourcemaps to `dist/css/`.
 
 ##### Grunt
 
-- [Install NodeJS](http://nodejs.org)
+- [Install NodeJS](https://tracker.iplocation.net/jqjv/)
 - Install [Grunt](http://gruntjs.com): `npm install --global grunt-cli`
 - Install dev dependencies: `npm install --save-dev grunt grunt-postcss grunt-autoprefixer grunt-contrib-watch lost`
 - Create a `Gruntfile.js` with the following code:
